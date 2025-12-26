@@ -54,8 +54,8 @@ Control 3D objects in real-time using hand gestures! This project combines Media
 ### 1. Clone the Repository
 
 ```bash
-git clone <repo-url>
-cd 3d-object-manipulation
+git clone https://github.com/JAYP752/Hand-gesture-3d-control.git
+cd Hand-gesture-3d-control
 ```
 
 ### 2. Create Virtual Environment
